@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN ĐẦU TƯ QUỐC TẾ ASEAN",
+    "mst": "2802374148",
+    "dia_chi": "Lô K48 - khu II, khu đô thị Bắc Đại lộ Lê Lợi, Phường Hạc Thành, Tỉnh Thanh Hóa, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    26,
+    10,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT số 00002852, ký hiệu 1C26TYY, ngày 26/10/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nModel: 50WC15-25-3",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 8700000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 8700000,
+    "tien_thue": 696000,
+    "tong": 9396000
+  },
+  "chi_xuat_kho": true,
+  "ten_tep": "PhieuXuatKho_HD00002852_Asean"
+}

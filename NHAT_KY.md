@@ -97,3 +97,4 @@
 - 28/11/2026: báo giá ASEAN 2711/2026/BG/TK-2: bản có dấu + chữ ký Giám đốc và bản Scan (1 trang).
 - 28/11/2026: báo giá 1 bơm chìm PEROTAC 200WC330-50-45 (330 m³/h, 45 m, 45 kW 3 pha mặc định, Đài Loan) x 155.000.000 + VAT 12.400.000 = 167.400.000; khách, số BG để trống; bản in không dấu.
 - 30/11/2026: Hợp đồng nguyên tắc 05.01.2026/AS-HĐ ngày 05/01/2026 (ngày theo anh yêu cầu) với CÔNG TY CỔ PHẦN ĐẦU TƯ QUỐC TẾ ASEAN, Giám đốc Lê Sĩ Tuấn (cập nhật du-lieu/khach_hang.json), hiệu lực đến 31/12/2027 như mẫu Đông Hải; TK bên B để trống. Không ghi Ông/Bà trước tên đại diện vì chưa rõ.
+- 30/11/2026: ASEAN: phiếu xuất kho theo 2 hóa đơn: 00001984 ngày 03/08/2026 (2 máy bơm 100WC70-15-5.5 x 10.600.000, tổng 22.896.000) và 00002852 ngày 26/10/2026 (1 máy bơm 50WC15-25-3 x 8.700.000, tổng 9.396.000); mỗi phiếu 2 bản, gộp Asean_PhieuXuatKho_HD1984_HD2852_x2.pdf (4 trang).
