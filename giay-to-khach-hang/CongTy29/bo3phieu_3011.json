@@ -1,0 +1,36 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH 2-9",
+    "mst": "0700212313",
+    "dia_chi": "Tổ dân phố Ngô Gia Khảm, Phường Châu Sơn, Tỉnh Ninh Bình, Việt Nam",
+    "dien_thoai": "0989769273 (Quang – người nhận hàng)"
+  },
+  "ngay": [
+    1,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng kinh tế số 3011/2026/HĐMB/TK/29 ngày 30/11/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nHiệu REDPUMP\nModel: B-3052\nLưu lượng: 3.8 m³/h; Cột áp: 45 m\nCông suất: 1.5 KW / 1 Pha/220V\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 4000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 4000000,
+    "tien_thue": 320000,
+    "tong": 4320000
+  },
+  "ten_tep": "Bo3Phieu_3011-2026_CongTy29",
+  "nhan": {
+    "ten_hang": "Máy bơm nước REDPUMP – Model: B-3052",
+    "so_kien": 1,
+    "ghi_chu": "",
+    "nguoi_nhan": "Quang"
+  }
+}
