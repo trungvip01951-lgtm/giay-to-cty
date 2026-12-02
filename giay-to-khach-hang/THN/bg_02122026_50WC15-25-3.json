@@ -1,0 +1,37 @@
+{
+  "so": "BG-02122026-......",
+  "ngay": [
+    2026,
+    12,
+    2
+  ],
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN TƯ VẤN XÂY DỰNG VÀ THƯƠNG MẠI THN VIỆT NAM",
+    "mst": "0106863736",
+    "dien_thoai": "",
+    "dia_chi": "Số 27, N07 LK18, Khu Văn Phú, Phường Kiến Hưng, Thành phố Hà Nội"
+  },
+  "hang": [
+    {
+      "ten": "Bơm chìm nước thải cánh cắt ngoài hủy xác lợn\nHiệu PEROTAC\nModel: 50WC15-25-3\nLưu lượng max: 35 m³/h\nCột áp max: 28 m\nCông suất: 3 KW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan\nHọng hút/xả: 50 DN",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 8700000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra": [
+    8700000,
+    696000,
+    9396000
+  ],
+  "ghi_chu": [
+    "Hàng mới 100%, nhập khẩu có đầy đủ CO, CQ; bảo hành 12 tháng theo điều kiện của hãng",
+    "Giao hàng trong vòng 1 ngày. Hiệu lực báo giá đến: 02/03/2027"
+  ],
+  "thanh_toan": "100% trước khi nhận hàng hoặc ngay khi nhận hàng",
+  "giao_hang": "Trong vòng 1 ngày kể từ ngày nhận được tiền của bên mua",
+  "dia_diem_giao": "Theo thỏa thuận của 2 bên",
+  "ten_tep": "BaoGia_PEROTAC_50WC15-25-3_02122026_THN",
+  "gon": true
+}
