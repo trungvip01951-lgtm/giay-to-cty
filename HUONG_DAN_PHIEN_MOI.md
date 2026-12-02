@@ -18,6 +18,7 @@
 | Nhãn gửi hàng dán kiện (PDF) | Thêm khóa "nhan" {ten_hang, so_kien, ghi_chu} vào JSON bộ 3 phiếu rồi `python3 cong-cu/tao_nhan_gui_hang.py don.json ra.pdf` |
 | Báo giá (bảng chào giá) Word + PDF | JSON như giay-to-khach-hang/BaoGia/bg_14112026_50GDL18-15x9.json rồi `python3 cong-cu/tao_bao_gia.py bg.json`, đổi PDF; kiểm 1 trang |
 | Hợp đồng thanh toán 2 lần (vd 70/30) + nghiệm thu + đề nghị TT từng lần | Mẫu giay-to-khach-hang/Watech/: hopdong_*.json ("thanh_toan": "2_lan", "lan1_phan_tram") → tao_hopdong_giaonhan.py và tao_nghiem_thu.py; denghi_lan*.json ("ngay_lap": null để trống ngày) → tao_denghi_100.py |
+| Văn bản Word chưa căn chỉnh (mẫu khách gửi) | Sửa nội dung xong chạy `python3 cong-cu/can_chinh_docx.py file.docx`, đổi PDF xem lại; thông tin bên A/B nên đưa về cùng kiểu bảng cho thẳng hàng (QUY_TAC 02/12/2026) |
 | Ảnh dấu/chữ ký mới | `python3 cong-cu/tach_nen_muc.py anh.jpg ra.png do|xanh [tam_x,tam_y,ban_kinh]` |
 ## Thông số đã chốt
 - A4, lề trên/dưới 20 mm, trái 30 mm, phải 20 mm (NĐ 30/2020/NĐ-CP, Phụ lục I). Times New Roman 12.
