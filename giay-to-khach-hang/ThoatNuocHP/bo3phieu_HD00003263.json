@@ -1,0 +1,62 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH MỘT THÀNH VIÊN THOÁT NƯỚC HẢI PHÒNG",
+    "mst": "0200149705",
+    "dia_chi": "Số 1 Lý Tự Trọng, Phường Hồng Bàng, Thành phố Hải Phòng, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    2,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT số 00003263, ký hiệu 1C26TYY, ngày 02/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước 200WC250-22-30\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 1,
+      "don_gia": 148000000
+    },
+    {
+      "ten": "Máy bơm nước 200WC300-15-18.5\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 1,
+      "don_gia": 95000000
+    },
+    {
+      "ten": "Máy bơm nước 80WC50-12-3\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 2,
+      "don_gia": 24000000
+    },
+    {
+      "ten": "Máy bơm nước 100WC100-15-5.5\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 2,
+      "don_gia": 40000000
+    },
+    {
+      "ten": "Máy bơm nước 100WC100-20-11\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 2,
+      "don_gia": 63500000
+    },
+    {
+      "ten": "Máy bơm nước 65WC35-15-3\n(gồm đầy đủ phụ kiện)",
+      "dvt": "bộ",
+      "sl": 2,
+      "don_gia": 21000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "bh_gon": true,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 540000000,
+    "tien_thue": 43200000,
+    "tong": 583200000
+  },
+  "ten_tep": "Bo3Phieu_HD00003263_ThoatNuocHP",
+  "co_chu_xk": 11
+}

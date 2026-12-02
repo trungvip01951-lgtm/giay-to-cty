@@ -101,7 +101,7 @@ def build(don):
         rows = [[str(i), "Kho Hà Nội", h["ten"], h["dvt"], str(h["sl"]), so(h["don_gia"]), so(h["sl"] * h["don_gia"])]
                 for i, h in enumerate(hang, 1)]
         t = m.table(d, ["STT", "Mã kho", "Tên vật tư / Model", "ĐVT", "SL", "Đơn giá", "Thành tiền"], rows,
-                    [1.3, 2.0, 5.1, 1.3, 1.0, 2.6, 2.7], size=12, center_cols=(0, 1, 3, 4, 5, 6))
+                    [1.3, 2.0, 5.1, 1.3, 1.0, 2.6, 2.7], size=don.get("co_chu_xk", 12), center_cols=(0, 1, 3, 4, 5, 6))  # nhiều dòng hàng: co_chu_xk 11
         dong_tien = ((("Cộng:", cong), (f"VAT {don['vat_phan_tram']}%:", vat)) if vat is not None else ()) + (("Tổng tiền thanh toán:", tong),)
         for nhan, v in dong_tien:
             c = t.add_row().cells
