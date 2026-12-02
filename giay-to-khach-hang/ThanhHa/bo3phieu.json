@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH KỸ THUẬT MÔI TRƯỜNG THANH HÀ",
+    "mst": "2803235309",
+    "dia_chi": "TDP Tùng Lâm, Phường Trúc Lâm, Tỉnh Thanh Hóa, Việt Nam",
+    "dien_thoai": "0396881390"
+  },
+  "ngay": [
+    2,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng kinh tế số 0212/2026/HĐMB/TK/TH ngày 02/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nHiệu PEROTAC\nModel: BL 4-16\nLưu lượng max: 35 m3/h\nCột áp max: 28 m\nCông suất: 3 KW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 8700000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 8700000,
+    "tien_thue": 696000,
+    "tong": 9396000
+  },
+  "ten_tep": "Bo3Phieu_0212-2026_ThanhHa"
+}
