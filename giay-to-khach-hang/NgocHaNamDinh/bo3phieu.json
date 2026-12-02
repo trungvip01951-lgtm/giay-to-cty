@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CHI NHÁNH CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ NGỌC HÀ TẠI NAM ĐỊNH",
+    "mst": "0101394777-008",
+    "dia_chi": "Số 135, đường Nguyễn Công Trứ, Phường Đông A, Tỉnh Ninh Bình, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    2,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT ký hiệu 1C26TYY ngày 02/12/2026",
+  "hang": [
+    {
+      "ten": "Bơm thoát nước trục đứng, bơm chìm\nModel: DOX-50M",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 5000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 10000000,
+    "tien_thue": 800000,
+    "tong": 10800000
+  },
+  "ten_tep": "Bo3Phieu_02122026_NgocHa"
+}
