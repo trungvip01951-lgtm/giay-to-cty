@@ -117,12 +117,17 @@ def hop_dong(don, anh_dau, out):
         m.para(d, f"Lần 1: Bên A thanh toán {pc}% giá trị hợp đồng sau khi hợp đồng được ký kết, số tiền {so(l1)}đ ({doc_so(l1)}).")
         m.para(d, f"Lần 2: Bên A thanh toán {100 - pc}% giá trị còn lại của hợp đồng, số tiền {so(tong - l1)}đ ({doc_so(tong - l1)}), "
                   "sau khi hai bên ký Biên bản nghiệm thu, bàn giao và bên B cung cấp đầy đủ hồ sơ thanh toán (Hóa đơn GTGT, CO – CQ).")
+    elif don.get("thanh_toan") == "khi_nhan":   # 100% ngay khi nhận hàng
+        m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, bằng tiền mặt hoặc chuyển khoản. "
+                  "Bên A thanh toán cho bên B 100% giá trị hợp đồng ngay khi nhận hàng.")
     else:
         m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, bằng tiền mặt hoặc chuyển khoản. "
                   "Bên A thanh toán cho bên B 100% giá trị hợp đồng trước khi nhận hàng hoặc ngay khi nhận hàng.")
     for x in dieu:
         if don.get("thanh_toan") == "50_50" and x.startswith("3.1. Thời gian giao hàng"):
             x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày nhận được thanh toán lần 1."
+        if don.get("thanh_toan") == "khi_nhan" and x.startswith("3.1. Thời gian giao hàng"):
+            x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày ký hợp đồng."
         if don.get("thanh_toan") == "2_lan" and x.startswith("3.1. Thời gian giao hàng"):
             x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày nhận được thanh toán lần 1."
         if don.get("thanh_toan") == "coc" and x.startswith("3.1. Thời gian giao hàng"):

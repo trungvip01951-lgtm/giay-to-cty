@@ -1,0 +1,35 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH TM NÔNG NGHIỆP KHANG AN",
+    "mst": "2700868388",
+    "dia_chi": "Tòa nhà Xuân Thiện, Khu đô thị Xuân Thành, Phường Hoa Lư, Tỉnh Ninh Bình, Việt Nam",
+    "dien_thoai": "02293.886.886",
+    "stk": "",
+    "ngan_hang": "",
+    "dai_dien": "Ông Đỗ Viết Tập",
+    "chuc_vu": "Tổng giám đốc"
+  },
+  "so_hd": "0412/2026/HĐMB/TK/KA",
+  "ngay_hd": [
+    4,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_0412-2026_KhangAn",
+  "thanh_toan": "khi_nhan",
+  "ghi_chu_gia": "Căn cứ Báo giá số BG-16112026-010 ngày 16/11/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Bơm ly tâm trục đứng\nHiệu PEROTAC\nModel: CDLF12-8\nLưu lượng: 7 - 16 m3/h\nCột áp: 56 - 95.5 m\nCông suất: 5.5 kW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 19900000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 39800000,
+    "tien_thue": 3184000,
+    "tong": 42984000
+  }
+}
