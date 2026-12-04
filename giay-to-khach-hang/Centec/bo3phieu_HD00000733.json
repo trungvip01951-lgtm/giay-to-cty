@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN CENTEC",
+    "mst": "0101932552",
+    "dia_chi": "Số 37, ngõ Giếng, phố Đông Các, Phường Đống Đa, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    13,
+    4,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT số 00000733, ký hiệu 1C26TYY, ngày 13/04/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nModel: SSM-450F",
+      "dvt": "chiếc",
+      "sl": 1,
+      "don_gia": 2500000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 2500000,
+    "tien_thue": 200000,
+    "tong": 2700000
+  },
+  "ten_tep": "Bo3Phieu_HD00000733_Centec"
+}
