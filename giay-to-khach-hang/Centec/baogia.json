@@ -1,0 +1,36 @@
+{
+  "so": "BG-13042026-......",
+  "ngay": [
+    2026,
+    4,
+    13
+  ],
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN CENTEC",
+    "mst": "0101932552",
+    "dien_thoai": "",
+    "dia_chi": "Số 37, ngõ Giếng, phố Đông Các, Phường Đống Đa, Thành phố Hà Nội, Việt Nam"
+  },
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nModel: SSM-450F",
+      "dvt": "chiếc",
+      "sl": 1,
+      "don_gia": 2500000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra": [
+    2500000,
+    200000,
+    2700000
+  ],
+  "ghi_chu": [
+    "Hàng mới 100%, bảo hành 12 tháng theo điều kiện của hãng",
+    "Giao hàng trong vòng 1 ngày. Hiệu lực báo giá: 30 ngày kể từ ngày báo giá"
+  ],
+  "thanh_toan": "100% trước khi nhận hàng hoặc ngay khi nhận hàng",
+  "giao_hang": "Trong vòng 1 ngày kể từ ngày nhận được tiền của bên mua",
+  "dia_diem_giao": "Theo thỏa thuận của 2 bên",
+  "ten_tep": "BaoGia_13042026_Centec"
+}
