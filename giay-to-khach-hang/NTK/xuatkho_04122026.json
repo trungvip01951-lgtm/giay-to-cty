@@ -1,0 +1,5 @@
+{"khach": {"ten": "NTK", "mst": "", "dia_chi": "", "dien_thoai": ""},
+ "ngay": [4, 12, 2026], "can_cu": "Xuất bán hàng cho khách",
+ "hang": [{"ten": "Động cơ máy bơm chìm 30KW", "dvt": "cái", "sl": 1, "don_gia": 50000000}],
+ "vat_phan_tram": 8, "kiem_tra_hoa_don": {"cong_tien_hang": 50000000, "tien_thue": 4000000, "tong": 54000000},
+ "chi_xuat_kho": true, "gap_ky": 6, "ten_tep": "PhieuXuatKho_04122026_NTK"}
