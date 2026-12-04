@@ -127,6 +127,8 @@ def hop_dong(don, anh_dau, out):
             x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày nhận được thanh toán lần 1."
         if don.get("thanh_toan") == "coc" and x.startswith("3.1. Thời gian giao hàng"):
             x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày nhận được tiền đặt cọc của bên mua."
+        if don.get("bao_hanh") and x.startswith("6.1.") and "12 tháng" in x:   # bảo hành khác 12 tháng (vd AQUARIS 24 tháng)
+            x = x.replace("12 tháng", don["bao_hanh"])
         if re.match(r"^Điều \d+:", x):
             m.para(d, x, bold=True, after=2, keep=True)
         elif x.startswith("Địa chỉ giao nhận chứng từ") and kh.get("nhan_ho_so"):
