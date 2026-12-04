@@ -1,0 +1,33 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN ĐẦU TƯ QUỐC TẾ ASEAN",
+    "mst": "2802374148",
+    "dia_chi": "Lô K48 - khu II, khu đô thị Bắc Đại lộ Lê Lợi, Phường Hạc Thành, Tỉnh Thanh Hóa, Việt Nam",
+    "dien_thoai": "",
+    "stk": "",
+    "ngan_hang": "",
+    "dai_dien": "Lê Sĩ Tuấn",
+    "chuc_vu": "Giám đốc"
+  },
+  "so_hd": "0412/2026/HĐMB/TK/AS",
+  "ngay_hd": [
+    4,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_0412-2026_Asean_DongCo",
+  "hang": [
+    {
+      "ten": "Động cơ điện Motology\n3 Pha 2.2 KW, 4 Cực, kiểu lắp B3",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 2500000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 5000000,
+    "tien_thue": 400000,
+    "tong": 5400000
+  }
+}
