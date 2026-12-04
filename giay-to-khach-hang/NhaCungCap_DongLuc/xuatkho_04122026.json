@@ -1,4 +1,25 @@
-{"ngay": [4, 12, 2026],
- "hang": [{"ten": "Máy bơm chìm\nModel: SFM9-8-0.25F", "dvt": "cái", "sl": 10},
-          {"ten": "Máy khuấy chìm\nModel: MIX-0.4", "dvt": "cái", "sl": 5}],
- "ten_tep": "PhieuXuatKho_DongLuc_04122026"}
+{
+  "ngay": [
+    4,
+    12,
+    2026
+  ],
+  "hang": [
+    {
+      "ten": "Máy bơm chìm\nModel: SFM9-8-0.25F",
+      "dvt": "cái",
+      "sl": 10
+    },
+    {
+      "ten": "Máy khuấy chìm\nModel: MIX-0.4",
+      "dvt": "cái",
+      "sl": 5
+    },
+    {
+      "ten": "Bơm định lượng\nModel: JBB60/0.5",
+      "dvt": "cái",
+      "sl": 5
+    }
+  ],
+  "ten_tep": "PhieuXuatKho_DongLuc_04122026"
+}

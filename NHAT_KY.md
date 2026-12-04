@@ -119,3 +119,4 @@
 - 04/12/2026: Centec (CÔNG TY CỔ PHẦN CENTEC, MST 0101932552, khách mới): 3 phiếu ngày 13/04/2026 theo hóa đơn 00000733 (1 máy bơm nước SSM-450F x 2.500.000 + VAT 200.000 = 2.700.000); file in 4 trang (bàn giao 2 bản). Lưu ý: hóa đơn tháng 4 còn ghi địa chỉ cũ Trung Kiên (34a Ngõ 53 Nguyễn Khoái), phiếu dùng địa chỉ hiện tại theo du-lieu.
 - 04/12/2026: Khang An: bản có dấu + Scan hợp đồng 0412/2026/HĐMB/TK/KA (3 trang, giáp lai) và đề nghị TT 100% (1 trang).
 - 04/12/2026: Centec: báo giá ngày 13/04/2026 khớp hóa đơn 00000733 (1 SSM-450F, 2.700.000), số BG để trống.
+- 04/12/2026: phiếu xuất kho Động Lực 04/12/2026 thêm 5 bơm định lượng JBB60/0.5; tổng 20 cái.
