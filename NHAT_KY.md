@@ -121,3 +121,4 @@
 - 04/12/2026: Centec: báo giá ngày 13/04/2026 khớp hóa đơn 00000733 (1 SSM-450F, 2.700.000), số BG để trống.
 - 04/12/2026: phiếu xuất kho Động Lực 04/12/2026 thêm 5 bơm định lượng JBB60/0.5; tổng 20 cái.
 - 04/12/2026: Phú Vinh (HĐ nháp 27/11/2026, 3SSM4/28, 4.266.000): bộ 3 phiếu bản có dấu (dấu tròn + chữ ký trên tên Nguyễn Trung) + Scan, SĐT người nhận đã sửa 0372944832.
+- 04/12/2026: phiếu xuất kho Động Lực (20 cái: SFM9-8-0.25F x10, MIX-0.4 x5, JBB60/0.5 x5) đổi ngày xuất sang 01/05/2026 theo anh (tệp PhieuXuatKho_DongLuc_01052026, bỏ bản 04/12).
