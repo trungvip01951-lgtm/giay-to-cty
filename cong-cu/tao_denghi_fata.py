@@ -30,7 +30,7 @@ def so(n):
 
 
 def doc_so(n):
-    """Đọc số tiền (< 1 tỷ) bằng chữ."""
+    """Đọc số tiền (đến hàng nghìn tỷ) bằng chữ."""
     d = ["không", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín"]
 
     def ba(x, day_du):
@@ -54,19 +54,23 @@ def doc_so(n):
         return " ".join(out)
 
     parts = []
-    tr, ng, dn = n // 10**6, n // 1000 % 1000, n % 1000
+    ty, tr, ng, dn = n // 10**9, n // 10**6 % 1000, n // 1000 % 1000, n % 1000
+    if ty:
+        parts.append(ba(ty, False) + " tỷ")
     if tr:
-        parts.append(ba(tr, False) + " triệu")
+        parts.append(ba(tr, bool(ty)) + " triệu")
     if ng:
-        parts.append(ba(ng, bool(tr)) + " nghìn")
+        parts.append(ba(ng, bool(ty or tr)) + " nghìn")
     if dn:
-        parts.append(ba(dn, bool(tr or ng)))
+        parts.append(ba(dn, bool(ty or tr or ng)))
     s = " ".join(parts) + " đồng"
     return s[0].upper() + s[1:]
 
 
 assert doc_so(CON_LAI) == "Một trăm sáu mươi triệu tám trăm mười hai nghìn đồng"
 assert doc_so(130_356_000) == "Một trăm ba mươi triệu ba trăm năm mươi sáu nghìn đồng"
+assert doc_so(1_815_339_600) == "Một tỷ tám trăm mười lăm triệu ba trăm ba mươi chín nghìn sáu trăm đồng"
+assert doc_so(2_005_000_000) == "Hai tỷ không trăm lẻ năm triệu đồng"
 
 
 def build(anh_dau=None, out_dir=None):

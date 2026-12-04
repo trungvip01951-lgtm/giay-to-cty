@@ -87,7 +87,8 @@ def hop_dong(don, anh_dau, out):
              ["", f"VAT ({don['vat_phan_tram']}%):", "", "", "", so(vat)],
              ["", "TỔNG CỘNG:", "", "", "", so(tong)]]
     m.table(d, ["STT", "Nội dung hàng hóa / Model", "ĐVT", "SL", "Đơn giá (VNĐ)", "Thành tiền (VNĐ)"], rows,
-            [1.3, 6.3, 1.5, 1.4, 2.7, 2.8], size=12, center_cols=(0, 2, 3, 4, 5))
+            [1.1, 6.2, 1.2, 1.2, 2.8, 3.5] if tong >= 10**9 else [1.3, 6.3, 1.5, 1.4, 2.7, 2.8],
+            size=12, center_cols=(0, 2, 3, 4, 5))   # tiền từ 1 tỷ: nới cột thành tiền cho không xuống dòng
     m.para(d, f"(Bằng chữ: {doc_so(tong)}./.)", italic=True)
     if don.get("ghi_chu_gia"):
         m.para(d, don["ghi_chu_gia"])

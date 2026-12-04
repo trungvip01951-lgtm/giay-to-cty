@@ -1,0 +1,101 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH ĐẦU TƯ XÂY DỰNG VÀ THƯƠNG MẠI 3M VIỆT NAM",
+    "mst": "0108765445",
+    "dia_chi": "Số 23B tổ 3, ngõ 6 đường Đa Sỹ, Phường Kiến Hưng, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": "",
+    "stk": "",
+    "ngan_hang": "",
+    "dai_dien": "Trần Việt Cường",
+    "chuc_vu": ""
+  },
+  "so_hd": "0412/2026/HĐMB/TK/3M",
+  "ngay_hd": [
+    4,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_0412-2026_3MVietNam",
+  "ghi_chu_gia": "Căn cứ Báo giá số 0112/2026/BG/TK-2 ngày 01/12/2026 của bên B.",
+  "bao_hanh": "24 tháng đối với hàng AQUARIS, 12 tháng đối với hàng còn lại",
+  "hang": [
+    {
+      "ten": "Máy thổi khí\nHiệu PEROTAC\nModel: RL65-4KW\nLưu lượng: 1.03 - 5.71 m³/min\nCột áp: 9.8 - 78.5 KPa\nCông suất: 4KW/3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 3,
+      "don_gia": 23940000
+    },
+    {
+      "ten": "Máy khuấy chìm\nHiệu AQUARIS\nModel: 4MIX-0.75\nLưu lượng max: 3.2 m³/min\nCông suất: 0.75KW/3 Pha/380V/50Hz\nXuất xứ: Italy",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 21375000
+    },
+    {
+      "ten": "Khớp nối nhanh\nHiệu EBARA\nModel: LS 50\nKhớp nối nhanh (auto coupling) DN50\nDùng cho bơm 50DVS\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 2400000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 65DVS53.7\nLưu lượng max: 60 m³/h\nCột áp max: 23 m\nCông suất: 3.7KW/3 Pha/380V/50Hz\nHọng xả: DN65\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 24,
+      "don_gia": 19800000
+    },
+    {
+      "ten": "Phao điện\nHiệu MAC3\nModel: MAC3\nPhao báo mức, cấp bảo vệ IP68\nCáp PVC 3x1\nXuất xứ: Italy",
+      "dvt": "cái",
+      "sl": 20,
+      "don_gia": 580000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 80DVS55.5\nLưu lượng :25 m³/h\nCột áp : 20  m\nCông suất: 5.5KW/3 Pha/380V/50Hz\nHọng xả: DN80\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 35000000
+    },
+    {
+      "ten": "Khớp nối nhanh\nHiệu EBARA\nModel: LL 65\nKhớp nối nhanh (auto coupling) DN65\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 8900000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 65DVS51.5\nLưu lượng max: 33 m³/h\nCột áp max: 15.8 m\nCông suất: 1.5KW/3 Pha/380V/50Hz\nHọng xả: DN65\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 23,
+      "don_gia": 13600000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 65DVS52.2\nLưu lượng max: 45 m³/h\nCột áp max: 17.5 m\nCông suất: 2.2KW/3 Pha/380V/50Hz\nHọng xả: DN65\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 8,
+      "don_gia": 18700000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 80DVS53.7\nLưu lượng max: 60 m³/h\nCột áp max: 23 m\nCông suất: 3.7KW/3 Pha/380V/50Hz\nHọng xả: DN80\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 10,
+      "don_gia": 20800000
+    },
+    {
+      "ten": "Khớp nối nhanh\nHiệu EBARA\nModel: LM 65\nKhớp nối nhanh (auto coupling) DN65\nDùng cho bơm 65/80DVS 1.5-3.7KW\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 65,
+      "don_gia": 4500000
+    },
+    {
+      "ten": "Bơm chìm nước thải\nHiệu EBARA\nModel: 50DVS51.5\nLưu lượng max: 18 m³/h\nCột áp max: 18.8 m\nCông suất: 1.5KW/3 Pha/380V/50Hz\nHọng xả: DN50\nXuất xứ: Trung Quốc",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 12000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 1680870000,
+    "tien_thue": 134469600,
+    "tong": 1815339600
+  }
+}
