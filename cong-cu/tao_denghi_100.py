@@ -28,7 +28,7 @@ def build(don, anh_dau, out_dir):
     m.para(d, f"Địa chỉ: {don['dia_chi']}", after=0)
     m.para(d, f"Mã số thuế: {don['mst']}", after=6)
     if don.get("hop_dong_so"):
-        m.para(d, f"Căn cứ Hợp đồng kinh tế số {don['hop_dong_so']} ký ngày {don['hop_dong_ngay']} giữa hai bên về việc cung cấp {don['hang']};")
+        m.para(d, f"Căn cứ Hợp đồng mua bán số {don['hop_dong_so']} ký ngày {don['hop_dong_ngay']} giữa hai bên về việc cung cấp {don['hang']};")
     elif don.get("bao_gia_so"):
         m.para(d, f"Căn cứ Báo giá số {don['bao_gia_so']} ngày {don['bao_gia_ngay']} của {TK['ten']} về việc cung cấp {don['hang']};")
     else:

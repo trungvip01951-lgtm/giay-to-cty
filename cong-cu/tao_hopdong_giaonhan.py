@@ -72,7 +72,7 @@ def hop_dong(don, anh_dau, out):
     d = m.new_doc()
     m.ANH_DAU = anh_dau
     m.quoc_hieu(d)
-    m.title(d, "HỢP ĐỒNG KINH TẾ", "(Số: " + (don.get("so_hd") or m.dots(30)) + ")")
+    m.title(d, "HỢP ĐỒNG MUA BÁN", "(Số: " + (don.get("so_hd") or m.dots(30)) + ")")
     for c in can_cu:
         m.para(d, "- " + c, italic=True, after=1)
     ng = don.get("ngay_hd")
@@ -125,6 +125,7 @@ def hop_dong(don, anh_dau, out):
         m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, bằng tiền mặt hoặc chuyển khoản. "
                   "Bên A thanh toán cho bên B 100% giá trị hợp đồng trước khi nhận hàng hoặc ngay khi nhận hàng.")
     for x in dieu:
+        x = x.replace("Hợp đồng kinh tế", "Hợp đồng mua bán").replace("hợp đồng kinh tế", "hợp đồng mua bán")   # anh chốt 05/12/2026
         if don.get("thanh_toan") == "50_50" and x.startswith("3.1. Thời gian giao hàng"):
             x = "3.1. Thời gian giao hàng: Trong vòng 1 ngày kể từ ngày nhận được thanh toán lần 1."
         if don.get("thanh_toan") == "khi_nhan" and x.startswith("3.1. Thời gian giao hàng"):
@@ -172,7 +173,7 @@ def giao_nhan(don, anh_dau, out):
     m.fix_layout(t, [7.6, 8.4])
     m.para(d, "", after=4)
     m.title(d, don.get("tieu_de_bb", "BIÊN BẢN GIAO NHẬN HÀNG HÓA"))
-    can_cu = f"Căn cứ Hợp đồng kinh tế số {don.get('so_hd') or m.dots(20)} ngày {don.get('ngay_hd_chu') or '..... tháng ..... năm 2026'}"
+    can_cu = f"Căn cứ Hợp đồng mua bán số {don.get('so_hd') or m.dots(20)} ngày {don.get('ngay_hd_chu') or '..... tháng ..... năm 2026'}"
     if hd:
         can_cu += f" và Hóa đơn GTGT số {hd['so']}, ký hiệu {hd['ky_hieu']}, ngày {hd['ngay']}"
     m.para(d, can_cu + ".", italic=True, after=4)

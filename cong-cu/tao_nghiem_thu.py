@@ -15,7 +15,7 @@ def build(don, js):
     d.styles["Normal"].font.size = m.Pt(11.5)   # gọn 1 trang
     m.quoc_hieu(d)
     m.title(d, "BIÊN BẢN NGHIỆM THU VÀ BÀN GIAO THIẾT BỊ", "(Số: ....../2026/BBNT)")
-    m.para(d, f"Căn cứ Hợp đồng kinh tế số {don.get('so_hd') or m.dots(25)} ngày {don.get('ngay_hd_chu') or '..... tháng ..... năm 2026'} giữa hai bên;", italic=True, after=6)
+    m.para(d, f"Căn cứ Hợp đồng mua bán số {don.get('so_hd') or m.dots(25)} ngày {don.get('ngay_hd_chu') or '..... tháng ..... năm 2026'} giữa hai bên;", italic=True, after=6)
     m.para(d, f"Hôm nay, ngày ..... tháng ..... năm 2026, tại {m.dots(50)}, chúng tôi gồm:", after=4)
     m.mixed(d, [("BÊN MUA: ", True), (kh["ten"], True), (" (gọi tắt là bên A)", False)])
     m.para(d, f"Địa chỉ: {kh['dia_chi']}", after=0)
