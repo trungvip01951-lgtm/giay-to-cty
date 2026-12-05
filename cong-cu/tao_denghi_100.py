@@ -27,7 +27,9 @@ def build(don, anh_dau, out_dir):
     m.mixed(d, [("Kính gửi: ", True), (don["khach"], True)])
     m.para(d, f"Địa chỉ: {don['dia_chi']}", after=0)
     m.para(d, f"Mã số thuế: {don['mst']}", after=6)
-    if don.get("hop_dong_so"):
+    if don.get("can_cu_chinh"):          # câu căn cứ tự ghi (vd không có hợp đồng/báo giá Trung Kiên)
+        m.para(d, don["can_cu_chinh"])
+    elif don.get("hop_dong_so"):
         m.para(d, f"Căn cứ Hợp đồng mua bán số {don['hop_dong_so']} ký ngày {don['hop_dong_ngay']} giữa hai bên về việc cung cấp {don['hang']};")
     elif don.get("bao_gia_so"):
         m.para(d, f"Căn cứ Báo giá số {don['bao_gia_so']} ngày {don['bao_gia_ngay']} của {TK['ten']} về việc cung cấp {don['hang']};")
