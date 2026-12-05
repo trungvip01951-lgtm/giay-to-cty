@@ -1,0 +1,36 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN NEO ADVANCE",
+    "mst": "0110034121",
+    "dia_chi": "Số 29B ngõ 211/229 - Phố Khương Trung - Phường Khương Đình - Hà Nội",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    5,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT ký hiệu 1C26TYY ngày 05/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm chìm\nModel: DWMT35-10-3",
+      "dvt": "chiếc",
+      "sl": 1,
+      "don_gia": 8200000
+    },
+    {
+      "ten": "Ống cốt dù phủ nhựa PVC, ĐK50mm",
+      "dvt": "mét",
+      "sl": 50,
+      "don_gia": 13000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 8850000,
+    "tien_thue": 708000,
+    "tong": 9558000
+  },
+  "ten_tep": "Bo3Phieu_05122026_NeoAdvance"
+}
