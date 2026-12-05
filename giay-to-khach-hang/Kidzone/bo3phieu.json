@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN KIDZONE ADVENTURES",
+    "mst": "0110683327",
+    "dia_chi": "610 Đường Láng, Phường Láng, TP Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    5,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất bán hàng cho khách",
+  "hang": [
+    {
+      "ten": "Máy bơm nước đầu INOX\nHiệu PEROTAC\nModel: CDXM120/20-2.2KW-220V\nLưu lượng max: 12 m³/h\nCột áp max: 37.5 m\nCông suất: 2.2KW/1 Pha/220V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 5000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 5000000,
+    "tien_thue": 400000,
+    "tong": 5400000
+  },
+  "ten_tep": "Bo3Phieu_05122026_Kidzone"
+}
