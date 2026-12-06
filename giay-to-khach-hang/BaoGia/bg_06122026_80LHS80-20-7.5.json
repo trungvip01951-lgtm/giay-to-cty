@@ -1,0 +1,35 @@
+{
+  "so": "BG-06122026-......",
+  "ngay": [
+    2026,
+    12,
+    6
+  ],
+  "khach": {
+    "ten": "",
+    "dien_thoai": "",
+    "dia_chi": ""
+  },
+  "hang": [
+    {
+      "ten": "Máy bơm đài phun\nHiệu PEROTAC\nModel: 80LHS80-20-7.5\nLưu lượng: 80 m³/h\nCột áp: 20 m\nCông suất: 7.5 kW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 23000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra": [
+    23000000,
+    1840000,
+    24840000
+  ],
+  "ghi_chu": [
+    "Hàng mới 100%, nhập khẩu có đầy đủ CO, CQ; bảo hành 12 tháng theo điều kiện của hãng",
+    "Giao hàng trong vòng 1 ngày. Hiệu lực báo giá: 30 ngày kể từ ngày báo giá"
+  ],
+  "thanh_toan": "100% trước khi nhận hàng hoặc ngay khi nhận hàng",
+  "giao_hang": "Trong vòng 1 ngày kể từ ngày nhận được tiền của bên mua",
+  "dia_diem_giao": "Theo thỏa thuận của 2 bên",
+  "ten_tep": "BaoGia_PEROTAC_80LHS80-20-7.5_06122026"
+}
