@@ -1,0 +1,34 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN NƯỚC GIẢI KHÁT SANEST KHÁNH HÒA",
+    "mst": "4201675916",
+    "dia_chi": "Quốc lộ 1, xã Nam Cam Ranh, tỉnh Khánh Hòa, Việt Nam",
+    "dien_thoai": "",
+    "stk": "",
+    "ngan_hang": "",
+    "dai_dien": "",
+    "chuc_vu": ""
+  },
+  "so_hd": "0812/2026/HĐMB/TK/SN",
+  "ngay_hd": [
+    8,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_0812-2026_Sanest",
+  "ghi_chu_gia": "Căn cứ Báo giá số BG-02122026-001 ngày 02/12/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Máy thổi khí con sò\nHiệu PEROTAC\nModel: GB-1100S/2\nLưu lượng max: 145 m3/h\nÁp lực max: 37 KPa\nCông suất: 1.1 kW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 8510000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 8510000,
+    "tien_thue": 680800,
+    "tong": 9190800
+  }
+}
