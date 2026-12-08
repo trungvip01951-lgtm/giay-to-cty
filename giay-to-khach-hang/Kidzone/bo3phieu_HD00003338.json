@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN KIDZONE ADVENTURES",
+    "mst": "0110683327",
+    "dia_chi": "610 Đường Láng, Phường Láng, TP Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    8,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT số 00003338, ký hiệu 1C26TYY, ngày 08/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước trục ngang\nHiệu Pentax\nModel: CMT100/61",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 5000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 5000000,
+    "tien_thue": 400000,
+    "tong": 5400000
+  },
+  "ten_tep": "Bo3Phieu_HD00003338_Kidzone"
+}
