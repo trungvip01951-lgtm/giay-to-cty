@@ -25,6 +25,11 @@ def bang_2cot(d, rows, w=(4.4, 11.6)):
 
 
 def build(bg, js):
+    global TK, BANK
+    if bg.get("ben_ban") == "thinh_vuong":   # chỉ khi anh Trung bảo làm cho Thịnh Vượng
+        ct = json.load(open(m.ROOT / "du-lieu/cong_ty_thinh_vuong.json", encoding="utf-8"))["cong_ty"]
+        TK, BANK = ct, ct["ngan_hang"]
+        m.TK, m.DD, m.BANK = ct, ct["dai_dien"], ct["ngan_hang"]
     k, hang = bg["khach"], bg["hang"]
     ngay = datetime.date(*bg["ngay"])
     cong = sum(h["sl"] * h["don_gia"] for h in hang)
@@ -34,8 +39,11 @@ def build(bg, js):
         assert [cong, vat, tong] == bg["kiem_tra"], (cong, vat, tong)
     d = m.new_doc()
     m.para(d, TK["ten"], bold=True, align=m.L, after=0)
-    m.para(d, f"HN: {TK['dia_chi']}", align=m.L, after=0)
-    m.para(d, f"HCM: {TK['dia_diem_kinh_doanh_hcm']['dia_chi']}", align=m.L, after=0)
+    m.para(d, f"{'HN: ' if TK.get('dia_diem_kinh_doanh_hcm') else 'Địa chỉ: '}{TK['dia_chi']}", align=m.L, after=0)
+    if TK.get("dia_diem_kinh_doanh_hcm"):
+        m.para(d, f"HCM: {TK['dia_diem_kinh_doanh_hcm']['dia_chi']}", align=m.L, after=0)
+    elif TK.get("van_phong"):
+        m.para(d, f"Văn phòng giao dịch: {TK['van_phong']}", align=m.L, after=0)
     m.para(d, f"Điện thoại: {TK['dien_thoai']}   |   MST: {TK['mst']}", align=m.L, after=10)
     m.para(d, "BẢNG CHÀO GIÁ THIẾT BỊ", bold=True, align=m.C, size=16, after=0)
     m.para(d, f"Số: {bg['so']}  –  Ngày {ngay.strftime('%d/%m/%Y')}", italic=True, align=m.C, after=6)
