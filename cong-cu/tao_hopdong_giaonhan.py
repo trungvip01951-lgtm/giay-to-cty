@@ -43,6 +43,8 @@ def thong_so(don):
 def ben_mua(d, kh, label, goi):
     m.mixed(d, [(f"{label}: ", True), (kh["ten"], True), (f" ({goi})", False)])
     m.para(d, f"Địa chỉ: {kh['dia_chi']}", after=0)
+    if kh.get("van_phong"):
+        m.para(d, f"Văn phòng giao dịch: {kh['van_phong']}", after=0)
     g = lambda k, n=25: kh.get(k) or m.dots(n)  # noqa: E731  (thiếu thông tin thì để chấm chấm điền tay)
     if kh.get("ke_toan"):
         m.para(d, f"Điện thoại kế toán: {kh['ke_toan']}", after=0)
