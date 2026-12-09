@@ -121,10 +121,10 @@ def hop_dong(don, anh_dau, out):
         m.para(d, f"Lần 2: Bên A thanh toán {100 - pc}% giá trị còn lại của hợp đồng, số tiền {so(tong - l1)}đ ({doc_so(tong - l1)}), "
                   "sau khi hai bên ký Biên bản nghiệm thu, bàn giao và bên B cung cấp đầy đủ hồ sơ thanh toán (Hóa đơn GTGT, CO – CQ).")
     elif don.get("thanh_toan") == "khi_nhan":   # 100% ngay khi nhận hàng
-        m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, bằng tiền mặt hoặc chuyển khoản. "
+        m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, theo hình thức chuyển khoản. "
                   "Bên A thanh toán cho bên B 100% giá trị hợp đồng ngay khi nhận hàng.")
     else:
-        m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, bằng tiền mặt hoặc chuyển khoản. "
+        m.para(d, "Việc thanh toán của Hợp đồng được thực hiện bằng đồng tiền Việt Nam, theo hình thức chuyển khoản. "
                   "Bên A thanh toán cho bên B 100% giá trị hợp đồng trước khi nhận hàng hoặc ngay khi nhận hàng.")
     for x in dieu:
         x = x.replace("Hợp đồng kinh tế", "Hợp đồng mua bán").replace("hợp đồng kinh tế", "hợp đồng mua bán")   # anh chốt 05/12/2026
