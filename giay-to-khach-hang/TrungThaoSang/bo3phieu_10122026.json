@@ -1,0 +1,44 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ TRUNG THẢO SANG",
+    "mst": "3703378785",
+    "dia_chi": "Số 26, Đường N14, Khu phố An Hòa, Phường Bình Dương, Thành phố Hồ Chí Minh, Việt Nam",
+    "dien_thoai": "0383550385",
+    "stk": "8968865555",
+    "ngan_hang": "Ngân hàng Quân Đội (MB) - Chi nhánh Bình Dương - PGD Bến Cát",
+    "dai_dien": "Bà Bùi Thị Sang",
+    "chuc_vu": "Giám đốc",
+    "email": "them15@gmail.com",
+    "dia_diem_giao": "Cây xăng Phụng Tân Tiến"
+  },
+  "ngay": [
+    10,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng mua bán số 1012/2026/HĐMB/TK/TTS ngày 10/12/2026",
+  "hang": [
+    {
+      "ten": "Bơm chìm nước thải\nHiệu PEROTAC\nModel: 65WC35-15-3\nLưu lượng max: 55 m3/h\nCột áp max: 24 m\nCông suất: 3 kW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 7000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 7000000,
+    "tien_thue": 560000,
+    "tong": 7560000
+  },
+  "ten_tep": "Bo3Phieu_10122026_TrungThaoSang",
+  "nhan": {
+    "ten_hang": "Bơm chìm nước thải PEROTAC – Model: 65WC35-15-3",
+    "so_kien": 1,
+    "ghi_chu": "",
+    "nguoi_nhan": "Điện nước Trung Thảo",
+    "dien_thoai": "",
+    "gui_qua": "Chành Mạnh Dũng 36"
+  }
+}

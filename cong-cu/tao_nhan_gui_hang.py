@@ -41,8 +41,11 @@ def ve(c, x0, y0, w, h, k, nh, i, n):
     dong(k["ten"], "SB", 19)
     if nh.get("nguoi_nhan"):
         dong(f"Người nhận: {nh['nguoi_nhan']}", "SB", 18)
-    dong(f"Điện thoại: {k['dien_thoai']}", "SB", 24)
+    if nh.get("dien_thoai", k.get("dien_thoai")):   # "dien_thoai": "" trong nhan = không in SĐT
+        dong(f"Điện thoại: {nh.get('dien_thoai', k.get('dien_thoai'))}", "SB", 24)
     dong(f"Địa chỉ nhận hàng: {k.get('dia_diem_giao') or k['dia_chi']}", s=16)
+    if nh.get("gui_qua"):
+        dong(f"Gửi qua: {nh['gui_qua']}", "SB", 18)
     ke()
     dong(f"Hàng: {nh['ten_hang']}", s=15)
     dong(f"Kiện {i}/{n}", "SB", 20)
