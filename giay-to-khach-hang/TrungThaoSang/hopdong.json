@@ -1,0 +1,34 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ TRUNG THẢO SANG",
+    "mst": "3703378785",
+    "dia_chi": "Số 26, Đường N14, Khu phố An Hòa, Phường Bình Dương, Thành phố Hồ Chí Minh, Việt Nam",
+    "dien_thoai": "",
+    "stk": "8968865555",
+    "ngan_hang": "Ngân hàng Quân Đội (MB) - Chi nhánh Bình Dương - PGD Bến Cát",
+    "dai_dien": "",
+    "chuc_vu": ""
+  },
+  "so_hd": "1012/2026/HĐMB/TK/TTS",
+  "ngay_hd": [
+    10,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_1012-2026_TrungThaoSang",
+  "ghi_chu_gia": "Căn cứ Báo giá số BG-10122026-002 ngày 10/12/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Bơm chìm nước thải\nHiệu PEROTAC\nModel: 65WC35-15-3\nLưu lượng max: 55 m3/h\nCột áp max: 24 m\nCông suất: 3 kW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 7000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 7000000,
+    "tien_thue": 560000,
+    "tong": 7560000
+  }
+}
