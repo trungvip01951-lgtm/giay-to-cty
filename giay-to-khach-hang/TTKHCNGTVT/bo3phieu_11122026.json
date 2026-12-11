@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "TRUNG TÂM KHOA HỌC CÔNG NGHỆ GIAO THÔNG VẬN TẢI",
+    "mst": "0104703631",
+    "dia_chi": "Nhà A4, trường ĐH giao thông vận tải, Phường Láng, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    11,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hóa đơn GTGT ký hiệu 1C26TYY ngày 11/12/2026",
+  "hang": [
+    {
+      "ten": "Máy sục khí (Máy bơm không khí)\nModel: RL-40S",
+      "dvt": "chiếc",
+      "sl": 1,
+      "don_gia": 13100000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 13100000,
+    "tien_thue": 1048000,
+    "tong": 14148000
+  },
+  "ten_tep": "Bo3Phieu_11122026_TTKHCNGTVT"
+}
