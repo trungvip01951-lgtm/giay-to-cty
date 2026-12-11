@@ -16,7 +16,8 @@ def build(don, js):
     d.styles["Normal"].font.size = m.Pt(12)
     m.quoc_hieu(d)
     m.title(d, "BIÊN BẢN GHI NHẬN TÌNH TRẠNG THIẾT BỊ", "(V/v: Máy bơm hỏng không sửa chữa được)")
-    m.para(d, f"Hôm nay, ngày ..... tháng ..... năm 2026, tại {m.dots(60)}, chúng tôi gồm:", after=4)
+    ng = don.get("ngay")   # [d, m, y]
+    m.para(d, (f"Hôm nay, ngày {ng[0]:02d} tháng {ng[1]:02d} năm {ng[2]}" if ng else "Hôm nay, ngày ..... tháng ..... năm 2026") + f", tại {m.dots(60)}, chúng tôi gồm:", after=4)
     m.mixed(d, [("BÊN A (Bên sử dụng thiết bị): ", True), (g("ten", 50), True)])
     m.para(d, f"Địa chỉ: {g('dia_chi', 80)}", after=0)
     m.para(d, f"Điện thoại: {g('dien_thoai', 25)}", after=0)
