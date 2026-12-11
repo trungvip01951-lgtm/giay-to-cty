@@ -1,0 +1,50 @@
+{
+  "khach": {
+    "ten": "Anh Chiến (Nước thải)",
+    "mst": "",
+    "dia_chi": "......................................................................",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    11,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Báo giá số BG-08122026-003 ngày 08/12/2026",
+  "hang": [
+    {
+      "ten": "Máy thổi khí PEROTAC RL50-4KW (Đài Loan)\nLưu lượng 3.2 m3/min; cột áp 3 m; 4 kW/3 Pha/380V",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 23400000
+    },
+    {
+      "ten": "Máy khuấy chìm PEROTAC MIX-0.4 (Đài Loan)\nLưu lượng max 1.8 m3/min; 0.4 kW/3 Pha/380V",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 13000000
+    },
+    {
+      "ten": "Bơm chìm nước thải PEROTAC SS-450 (Đài Loan)\nLưu lượng max 18 m3/h; cột áp max 12 m; 0.45 kW/3 Pha/380V",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 2500000
+    },
+    {
+      "ten": "Bơm định lượng AQUARIS JLM3001 (Italy)\nLưu lượng max 30 L/h; cột áp max 3 bar; 45 W/1 Pha/220V",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 4500000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "24 tháng đối với hàng AQUARIS, 12 tháng đối với hàng còn lại",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 71300000,
+    "tien_thue": 5704000,
+    "tong": 77004000
+  },
+  "ten_tep": "Bo3Phieu_11122026_AChien",
+  "co_chu_xk": 11,
+  "bh_gon": true
+}
