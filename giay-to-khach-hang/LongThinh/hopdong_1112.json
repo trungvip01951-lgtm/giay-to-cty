@@ -1,0 +1,100 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH LONG THỊNH",
+    "mst": "4700190579",
+    "dia_chi": "Tổ 6, Phường Đức Xuân, Tỉnh Thái Nguyên, Việt Nam",
+    "dien_thoai": "",
+    "stk": "119600282888",
+    "ngan_hang": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank) – Chi nhánh Bắc Kạn",
+    "dai_dien": "Ông Vũ Văn Long",
+    "chuc_vu": "Giám đốc"
+  },
+  "so_hd": "1112/2026/HĐMB/TK/LT",
+  "ngay_hd": [
+    11,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_1112-2026_LongThinh",
+  "ghi_chu_gia": "Căn cứ Hóa đơn GTGT ký hiệu 1C26TYY ngày 11/12/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Máy bơm nước, model: 200WQC250-22-30",
+      "dvt": "Cái",
+      "sl": 8,
+      "don_gia": 75000000
+    },
+    {
+      "ten": "Máy bơm chìm, model: 200WQ400-10-22",
+      "dvt": "Chiếc",
+      "sl": 1,
+      "don_gia": 24000000
+    },
+    {
+      "ten": "Máy bơm động cơ điện CM80-200B (30kW / 40HP)",
+      "dvt": "Cái",
+      "sl": 3,
+      "don_gia": 24000000
+    },
+    {
+      "ten": "Bơm HAPPYPRO KBZ47.5-380V/2P/10HP/4\"",
+      "dvt": "Bộ",
+      "sl": 4,
+      "don_gia": 23000000
+    },
+    {
+      "ten": "Máy bơm chìm, model: KTZ47.5/380V",
+      "dvt": "Chiếc",
+      "sl": 11,
+      "don_gia": 22000000
+    },
+    {
+      "ten": "Bơm Ebara model: 65DVS52.2 (DOL)",
+      "dvt": "Chiếc",
+      "sl": 8,
+      "don_gia": 18700000
+    },
+    {
+      "ten": "Máy bơm nước, model: CM40-250/11",
+      "dvt": "Cái",
+      "sl": 24,
+      "don_gia": 15500000
+    },
+    {
+      "ten": "Máy bơm nước hiệu THINKING TD100-27G/2/11kW/380V",
+      "dvt": "Cái",
+      "sl": 2,
+      "don_gia": 14500000
+    },
+    {
+      "ten": "Máy bơm nước, model: 150WC100-10-5.5",
+      "dvt": "Cái",
+      "sl": 40,
+      "don_gia": 10000000
+    },
+    {
+      "ten": "Máy bơm nước, model: 100WC70-15-5.5",
+      "dvt": "Cái",
+      "sl": 42,
+      "don_gia": 9900000
+    },
+    {
+      "ten": "Máy bơm nước, model: CM40-160/4.0",
+      "dvt": "Cái",
+      "sl": 35,
+      "don_gia": 8100000
+    },
+    {
+      "ten": "Máy bơm nước, model: 100WC65-12-4",
+      "dvt": "Cái",
+      "sl": 30,
+      "don_gia": 7200000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 2895900000,
+    "tien_thue": 231672000,
+    "tong": 3127572000
+  }
+}

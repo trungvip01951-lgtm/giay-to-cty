@@ -1,0 +1,88 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH ĐẦU TƯ XÂY DỰNG VÀ THƯƠNG MẠI 3M VIỆT NAM",
+    "mst": "0108765445",
+    "dia_chi": "Số 223B, tổ 3, ngõ 6, đường Đa Sỹ, Phường Kiến Hưng, Thành phố Hà Nội",
+    "dien_thoai": "0979.71.8686",
+    "stk": "93979718686",
+    "ngan_hang": "Ngân hàng TMCP Quân Đội, chi nhánh Mỹ Đình",
+    "dai_dien": "Ông Trần Việt Cường",
+    "chuc_vu": "Giám đốc"
+  },
+  "so_hd": "1212/2026/HĐMB/TK/3M",
+  "ngay_hd": [
+    12,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_1212-2026_3MVietNam",
+  "ghi_chu_gia": "Căn cứ Hóa đơn GTGT ký hiệu 1C26TYY ngày 12/12/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Bơm đứng HP ISG80-160IA-380V/15HP/11KW/2P",
+      "dvt": "Bộ",
+      "sl": 4,
+      "don_gia": 26000000
+    },
+    {
+      "ten": "Máy bơm nước Shimge - Model: 100WQ7.5QG (7.5kW/3 pha)",
+      "dvt": "Cái",
+      "sl": 2,
+      "don_gia": 16100000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 18.5kW/3 pha\nModel: CMS65-200B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 3,
+      "don_gia": 14500000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 18.5kW/3 pha\nModel: CMS50-250B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 4,
+      "don_gia": 14500000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 11kW/3 pha\nModel: CMS50-200B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 21,
+      "don_gia": 10700000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 11kW/3 pha\nModel: CMS40-250B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 15,
+      "don_gia": 10700000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 5.5kW/3 pha\nModel: CMS40-200B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 30,
+      "don_gia": 7300000
+    },
+    {
+      "ten": "Máy bơm nước, model: 100WC65-12-4",
+      "dvt": "Cái",
+      "sl": 50,
+      "don_gia": 7200000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 5.5kW/3 pha\nModel: CMS50-160B, Xuất xứ: China",
+      "dvt": "Cái",
+      "sl": 44,
+      "don_gia": 7100000
+    },
+    {
+      "ten": "Máy bơm nước trục ngang HT 5.5kW/3 pha\nXuất xứ: China",
+      "dvt": "Cái",
+      "sl": 14,
+      "don_gia": 7100000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 1613700000,
+    "tien_thue": 129096000,
+    "tong": 1742796000
+  }
+}

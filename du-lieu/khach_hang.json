@@ -462,15 +462,15 @@
       "ma": "3MVietNam",
       "ten": "CÔNG TY TNHH ĐẦU TƯ XÂY DỰNG VÀ THƯƠNG MẠI 3M VIỆT NAM",
       "mst": "0108765445",
-      "dia_chi": "Số 23B tổ 3, ngõ 6 đường Đa Sỹ, Phường Kiến Hưng, Thành phố Hà Nội, Việt Nam",
+      "dia_chi": "Số 223B, tổ 3, ngõ 6, đường Đa Sỹ, Phường Kiến Hưng, Thành phố Hà Nội",
       "dia_chi_cu": "Số 23B tổ 3, ngõ 6 đường Đa Sỹ, Phường Kiến Hưng, Quận Hà Đông, Thành phố Hà Nội",
-      "dien_thoai": "",
-      "stk": "",
-      "ngan_hang": "",
-      "dai_dien": "Trần Việt Cường",
-      "chuc_vu": "",
+      "dien_thoai": "0979.71.8686",
+      "stk": "93979718686",
+      "ngan_hang": "Ngân hàng TMCP Quân Đội, chi nhánh Mỹ Đình",
+      "dai_dien": "Ông Trần Việt Cường",
+      "chuc_vu": "Giám đốc",
       "nguon": "Tra mạng 04/12/2026: tratencongty.com (đang hoạt động, cấp 31/05/2019; trang không ghi chức danh đại diện); địa chỉ bỏ 'Quận Hà Đông' theo đơn vị hành chính mới",
-      "cap_nhat": "04/12/2026"
+      "cap_nhat": "14/12/2026 (anh gửi thông tin bên A)"
     },
     {
       "ma": "NgocKhanhCKS",
@@ -563,6 +563,19 @@
       "dien_thoai": "",
       "nguon": "hóa đơn nháp 1C26TYY ngày 11/12/2026 anh gửi",
       "cap_nhat": "11/12/2026"
+    },
+    {
+      "ma": "LongThinh",
+      "ten": "CÔNG TY TNHH LONG THỊNH",
+      "mst": "4700190579",
+      "dia_chi": "Tổ 6, Phường Đức Xuân, Tỉnh Thái Nguyên, Việt Nam",
+      "dien_thoai": "",
+      "stk": "119600282888",
+      "ngan_hang": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank) – Chi nhánh Bắc Kạn",
+      "dai_dien": "Ông Vũ Văn Long",
+      "chuc_vu": "Giám đốc",
+      "nguon": "Zalo Vũ Hào 11/12/2026 + hóa đơn nháp 11/12/2026",
+      "cap_nhat": "14/12/2026"
     }
   ],
   "nha_cung_cap": [
