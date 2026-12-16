@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH MAY MẶC XUẤT KHẨU VIT GARMENT",
+    "mst": "2500214412",
+    "dia_chi": "Khu công nghiệp Quang Minh, Xã Quang Minh, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    16,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Báo giá số BG-01122026-007 ngày 01/12/2026",
+  "hang": [
+    {
+      "ten": "Bơm chìm nước thải PEROTAC SSM-250F (1 pha) (Đài Loan)\nLưu lượng max 9 m3/h; cột áp max 7 m; 0.25 kW/1 Pha/220V/50Hz",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 1800000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng theo điều kiện của hãng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 1800000,
+    "tien_thue": 144000,
+    "tong": 1944000
+  },
+  "ten_tep": "Bo3Phieu_16122026_VitGarment"
+}
