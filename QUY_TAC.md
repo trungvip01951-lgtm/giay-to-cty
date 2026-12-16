@@ -22,3 +22,4 @@
 - Tên hợp đồng: luôn là "HỢP ĐỒNG MUA BÁN" (không dùng "Hợp đồng kinh tế"), kể cả câu căn cứ trong đề nghị thanh toán, phiếu, biên bản ("Căn cứ Hợp đồng mua bán số ..."). (anh Trung chốt 05/12/2026)
 - Hợp đồng: phương thức thanh toán chỉ ghi chuyển khoản, không ghi tiền mặt (anh chốt 09/12/2026: "hợp đồng thì hình thức thanh toán chỉ có bằng CK cho a nhé bỏ cái tiền mặt đi").
 - Từ 16/12/2026 (anh duyệt "Làm cả 6 việc"): làm giấy tờ bằng `cong-cu/lam.py` – chỉ gửi khi báo "KẾT QUẢ: ĐẠT HẾT". Bản có dấu/bản in tạo lại được nên không lưu lên kho. Nhật ký ghi theo tháng ở nhat-ky/; việc đang chờ ghi ở TRANG_THAI.md.
+- Từ 16/12/2026 (anh: "Tất cả giấy tờ trả file ở đây hết cho a nhé để tiện a tải về hay lấy chuyển khách"): giấy tờ thành phẩm tải lên Google Drive của anh, thư mục "Giấy tờ công ty" (https://drive.google.com/drive/folders/1ke3VpGXrH7JzmCExW_lz6JEbEd-xfO5n), gửi link về kênh giấy-tờ-công-ty; kho vẫn lưu như cũ.
