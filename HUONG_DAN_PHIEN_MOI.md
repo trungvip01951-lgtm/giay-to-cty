@@ -1,5 +1,6 @@
 # Hướng dẫn làm việc cho phiên mới (cập nhật 27/10/2026)
 ## Việc anh Trung hay nhờ và cách làm
+> Từ 16/12/2026: hợp đồng, 3 phiếu, báo giá, đề nghị, nghiệm thu, biên bản hỏng, nhãn → dùng `cong-cu/lam.py` (xem TRANG_THAI.md). Bảng dưới là cách làm từng bước / văn bản của khách.
 | Việc | Cách làm |
 |---|---|
 | Nhận đơn của khách (bước đầu tiên) | `python3 cong-cu/tra_khach.py <MST hoặc tên>` lấy thông tin từ du-lieu/khach_hang.json; khách có mẫu hợp đồng riêng (trường mau_hop_dong) thì làm theo mẫu đó. Thông tin mới thì cập nhật vào du-lieu/khach_hang.json |

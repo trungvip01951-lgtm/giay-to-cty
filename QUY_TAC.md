@@ -21,3 +21,4 @@
 - Số bản khi làm bản IN: biên bản bàn giao luôn in 2 bản; hợp đồng mặc định 2 bản, anh bảo 4 thì in 4 (gộp vào file PDF in luôn đủ số bản). Phiếu xuất kho, phiếu bảo hành, đề nghị thanh toán: 1 bản trừ khi anh dặn khác. (anh Trung chốt 02/12/2026: "bàn giao bao giờ cũng làm 2 bản và hợp đồng mặc định là 2 bản khi nào a bảo 4 thì in 4")
 - Tên hợp đồng: luôn là "HỢP ĐỒNG MUA BÁN" (không dùng "Hợp đồng kinh tế"), kể cả câu căn cứ trong đề nghị thanh toán, phiếu, biên bản ("Căn cứ Hợp đồng mua bán số ..."). (anh Trung chốt 05/12/2026)
 - Hợp đồng: phương thức thanh toán chỉ ghi chuyển khoản, không ghi tiền mặt (anh chốt 09/12/2026: "hợp đồng thì hình thức thanh toán chỉ có bằng CK cho a nhé bỏ cái tiền mặt đi").
+- Từ 16/12/2026 (anh duyệt "Làm cả 6 việc"): làm giấy tờ bằng `cong-cu/lam.py` – chỉ gửi khi báo "KẾT QUẢ: ĐẠT HẾT". Bản có dấu/bản in tạo lại được nên không lưu lên kho. Nhật ký ghi theo tháng ở nhat-ky/; việc đang chờ ghi ở TRANG_THAI.md.

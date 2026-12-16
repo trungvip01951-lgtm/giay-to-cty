@@ -1,3 +1,23 @@
 __pycache__/
 *.pyc
 .~lock*
+
+# Bản tạo lại được từ Word/PDF gốc + JSON (anh Trung duyệt 16/12/2026: không lưu lên kho, lịch sử cũ giữ nguyên).
+# Tạo lại: python3 cong-cu/lam.py <loai> <don.json> --scan --in
+giay-to-khach-hang/**/*_CoDau.pdf
+giay-to-khach-hang/**/*_CoDau.docx
+giay-to-khach-hang/**/BanIn_*.pdf
+giay-to-khach-hang/**/*_BanIn.pdf
+giay-to-khach-hang/**/*_TronBo.pdf
+giay-to-khach-hang/**/*HD2ban*.pdf
+giay-to-khach-hang/**/*_3Phieu_NhanGui.pdf
+giay-to-khach-hang/**/*_x2.pdf
+giay-to-khach-hang/**/*_x4.pdf
+.lam_tam.json
+.lam_trang/
+# Giữ lại bản có dấu không có tệp gốc trong kho:
+!giay-to-khach-hang/FATA/HopDong_HDKT102026-TK-H_FATA_CoDau.pdf
+!giay-to-khach-hang/FATA/PhuLuc01_HDKT102026-TK-H_FATA_CoDau.pdf
+!giay-to-khach-hang/NhapKhau_Yilutong/SalesConfirmation_YA482-26002_CoDau.pdf
+!giay-to-khach-hang/NhapKhau_Youli/ProformaInvoice_YL513-260602_CoDau.pdf
+!giay-to-khach-hang/Xcelwood/TK-2026-QUOTE-00486_Bo3phieu_CoDau.pdf

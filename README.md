@@ -14,6 +14,6 @@ Kho riêng tư (private) lưu thông tin công ty và mẫu giấy tờ của C�
 | `cong-no/CongNo_TrungKien.xlsx` | Bảng công nợ: đơn hàng, mã hàng, giao hàng, xuất hóa đơn, thu tiền, công nợ từng khách |
 | `cong-no/CongNo_ThuLien.xlsm` | Đơn hàng và công nợ riêng Công ty TNHH vật tư thiết bị Thu Liên (có macro): nút TẠO ĐƠN MỚI (tên theo ngày), tự cập nhật TongQuan, sheet BangGia (gõ model ra giá gợi ý), mỗi đơn một sheet |
 | `CLAUDE.md`, `HUONG_DAN_PHIEN_MOI.md`, `requirements.txt` | Hướng dẫn cho phiên làm việc mới |
-| `QUY_TAC.md`, `SO_LOI.md`, `NHAT_KY.md`, `KHOA_VIEC.md` | Quy tắc dự án, sổ lỗi, nhật ký thay đổi, sổ khoá việc |
+| `QUY_TAC.md`, `TRANG_THAI.md`, `SO_LOI.md`, `nhat-ky/`, `KHOA_VIEC.md` | Quy tắc dự án, trạng thái + lệnh nhanh, sổ lỗi, nhật ký theo tháng, sổ khoá việc |
 
 Cần sửa thông tin công ty: sửa trong `du-lieu/cong_ty_trung_kien.json` rồi chạy lại `tao_mau.py`.
