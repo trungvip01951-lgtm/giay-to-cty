@@ -1,0 +1,35 @@
+{
+  "khach": {
+    "ten": "CÔNG TY TNHH XÂY DỰNG THƯƠNG MẠI PHÚ MỸ",
+    "mst": "2500314833",
+    "dia_chi": "Tổ dân phố Tấm, Phường Vĩnh Phúc, Tỉnh Phú Thọ, Việt Nam",
+    "dien_thoai": "",
+    "email": "congtytnhhphumy2021@gmail.com",
+    "stk": "",
+    "ngan_hang": "",
+    "dai_dien": "",
+    "chuc_vu": ""
+  },
+  "so_hd": "1612/2026/HĐMB/TK/PM",
+  "ngay_hd": [
+    16,
+    12,
+    2026
+  ],
+  "ten_tep": "HopDong_1612-2026_PhuMy",
+  "ghi_chu_gia": "Căn cứ Báo giá số 1612/2026/BG/TK-2 ngày 16/12/2026 của bên B.",
+  "hang": [
+    {
+      "ten": "Bơm ly tâm trục ngang\nHiệu PEROTAC\nModel: CM40-200/5.5\nLưu lượng: 0 - 42 m³/h\nCột áp: 46 - 30 m\nCông suất: 5.5 KW / 3 Pha/380V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 11000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 11000000,
+    "tien_thue": 880000,
+    "tong": 11880000
+  }
+}
