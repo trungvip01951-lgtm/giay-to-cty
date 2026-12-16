@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN THIẾT BỊ CÔNG NGHIỆP PHÚ SỸ",
+    "mst": "0106201531",
+    "dia_chi": "Số 1155 đường Giải Phóng, Phường Hoàng Mai, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    8,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng mua bán số 0812/2026/HĐMB/TK/PS ngày 08/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước, model: 150WC150-25-15",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 29300000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng theo điều kiện của hãng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 58600000,
+    "tien_thue": 4688000,
+    "tong": 63288000
+  },
+  "ten_tep": "Bo3Phieu_08122026_PhuSy"
+}
