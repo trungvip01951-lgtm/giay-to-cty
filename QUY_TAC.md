@@ -1,5 +1,6 @@
 # Quy tắc dự án giấy tờ Trung Kiên
 (Chốt trong hồ sơ ngày 23/10/2026; mục 2 của ho-so/HoSo_...md là bản đầy đủ.)
+- **QUY TẮC CỨNG (anh chốt 17/12/2026, nguyên văn: "khi làm nếu phát sinh vấn đề gì em cảm thấy k phù hợp hoặc đi ngược với mục đích yêu cầu của a thì trong phạm vi của e em hãy tự sửa và cải tiến dự án để dự án càng làm càng tốt hơn nhé đây là quy tắc cứng nhé em")**: thấy điểm không phù hợp/ngược mục đích thì tự sửa, cải tiến kho/mẫu/công cụ trong phạm vi việc đang làm, ghi nhật ký; chỉ hỏi anh việc không hoàn tác được hoặc có hậu quả lớn (giá, tên/MST công ty, xoá).
 - Chỉ làm giấy tờ của Trung Kiên. Thịnh Vượng/chị Thảo: khi anh Trung bảo làm mới làm (ghi nguyên văn 23/10/2026: "làm của trung thôi ko làm thảo khi nào a bảo làm cho thảo mới thay thông tin thảo").
 - Bên bán ký: GIÁM ĐỐC – Nguyễn Việt Trung. Biên bản bàn giao và phiếu bảo hành: dưới "Đại diện bên giao"/"Đại diện bên bán" in tên **Nguyễn Trung** (kể cả bản Word để in; anh Trung chốt 10/11/2026, thay quy tắc cũ ghi Hà Thu Thảo). Phiếu xuất kho: dưới "Đại diện bên bán" cũng in tên **Nguyễn Trung** (anh Trung chốt 16/11/2026: "Xuất kho của trung kiên bên chỗ ký của trung cũng để tên nguyễn trung").
 - Chỗ ký, đóng dấu để trống (ký tay). Font Times New Roman 12, A4.
