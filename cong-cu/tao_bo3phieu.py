@@ -133,7 +133,7 @@ def build(don):
              for i, h in enumerate(hang, 1)],   # bản đóng dấu: tên hàng 1 dòng để đủ chỗ dấu
             [1.2, 10.0, 2.4, 2.4], size=11, center_cols=(0, 2, 3))
     for x in ["I./ Bên bán hàng cam kết bảo hành cho những hàng hoá đã giao theo Biên bản bàn giao hàng hoá.",
-              f"II./ Thời gian bảo hành: {don['bao_hanh']} kể từ ngày ký biên bản bàn giao đưa vào sử dụng.",
+              f"II./ Thời gian bảo hành: {don.get('bao_hanh', '12 tháng')} kể từ ngày ký biên bản bàn giao đưa vào sử dụng.",
               "III./ Điều kiện bảo hành: Bảo hành cho những lỗi của nhà sản xuất.",
               f"IV./ Địa điểm bảo hành: {TK['dia_chi']}",
               "V./ Những trường hợp không được bảo hành:"]:
@@ -168,7 +168,7 @@ def build(don):
             [[str(i), h["ten"], f"{h['sl']} {h['dvt'].lower()}"] for i, h in enumerate(hang, 1)],
             [1.2, 11.8, 3.0], center_cols=(0, 2))
     m.para(d, "Chất lượng: Hàng mới 100%", after=1)
-    m.para(d, f"Bảo hành: {don['bao_hanh']}", after=1)
+    m.para(d, f"Bảo hành: {don.get('bao_hanh', '12 tháng')}", after=1)
     m.para(d, "Hai bên tiến hành bàn giao với số lượng như trên. Biên bản được lập thành 02 bản, mỗi bên giữ 01 bản.", after=10)
     ky(d, ["Đại diện bên nhận", "Đại diện bên giao"], {1: TEN_GIAO}, gap=don.get("gap_ky", 4))
 

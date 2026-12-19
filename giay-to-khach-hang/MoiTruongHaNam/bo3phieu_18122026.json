@@ -1,0 +1,35 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN MÔI TRƯỜNG VÀ CÔNG TRÌNH ĐÔ THỊ HÀ NAM",
+    "mst": "0700101892",
+    "dia_chi": "Số 150, đường Trường Chinh, Phường Phủ Lý, Tỉnh Ninh Bình",
+    "dien_thoai": ""
+  },
+  "ngay": [
+    18,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng mua bán số 1812/2026/HĐMB/TK/MTHN ngày 18/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước 3.7KW",
+      "dvt": "bộ",
+      "sl": 1,
+      "don_gia": 18500000
+    },
+    {
+      "ten": "Máy bơm chìm 1.5KW",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 7000000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 25500000,
+    "tien_thue": 2040000,
+    "tong": 27540000
+  },
+  "ten_tep": "Bo3Phieu_18122026_MoiTruongHaNam"
+}
