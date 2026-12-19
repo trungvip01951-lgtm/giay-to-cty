@@ -11,3 +11,4 @@
 | 10/12/2026 | Khối ký hợp đồng khách (HB) tách sang trang sau (chữ ký một trang, tên trang sau) | Sửa riêng; từ 16/12 lam.py tự giữ khối ký liền trang |
 | 10/12/2026 | Script thay chữ lặp vô tận khi chữ mới chứa chữ cũ ("DN80" → "DN80 (nối mặt bích)") | Tìm tiếp từ sau chỗ vừa thay |
 | 11/12/2026 | 3 phiếu tràn trang (mô tả hàng dài, bản có dấu chừa khoảng ký lớn) | lam.py tự co chữ / bớt khoảng ký, báo LỖI nếu vẫn tràn |
+| 19/12/2026 | Bản in hợp đồng Môi Trường Hà Nam ghép từ bản _CoDau (có dấu) – anh cần bản KHÔNG dấu để in rồi ký tay | Bản in luôn lấy PDF không dấu (lam.py --in đã đúng); không ghép tay từ _CoDau |
