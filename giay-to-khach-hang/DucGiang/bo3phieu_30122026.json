@@ -1,0 +1,30 @@
+{
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN GIẶT LÀ VÀ ĐẦU TƯ ĐỨC GIANG",
+    "mst": "0107475359",
+    "dia_chi": "Số 59 phố Đức Giang, phường Việt Hưng, TP Hà Nội",
+    "dien_thoai": "02436556216"
+  },
+  "ngay": [
+    30,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Hợp đồng mua bán số 2812/2026/HĐMB/TK/ĐG ngày 28/12/2026",
+  "hang": [
+    {
+      "ten": "Máy bơm nước\nModel: CM40-250",
+      "dvt": "cái",
+      "sl": 2,
+      "don_gia": 16600000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "bao_hanh": "12 tháng",
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 33200000,
+    "tien_thue": 2656000,
+    "tong": 35856000
+  },
+  "ten_tep": "Bo3Phieu_30122026_DucGiang"
+}
