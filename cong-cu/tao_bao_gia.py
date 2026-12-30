@@ -38,6 +38,10 @@ def build(bg, js):
     if bg.get("kiem_tra"):
         assert [cong, vat, tong] == bg["kiem_tra"], (cong, vat, tong)
     d = m.new_doc()
+    if bg.get("gon"):   # báo giá nhiều dòng: thu lề trên/dưới cho vừa 1 trang
+        d.sections[0].top_margin = d.sections[0].bottom_margin = 432000   # 1,2 cm
+        d.styles["Normal"].paragraph_format.line_spacing = 1.0
+        d.styles["Normal"].paragraph_format.space_after = Pt(1)
     m.para(d, TK["ten"], bold=True, align=m.L, after=0)
     m.para(d, f"{'HN: ' if TK.get('dia_diem_kinh_doanh_hcm') else 'Địa chỉ: '}{TK['dia_chi']}", align=m.L, after=0)
     if TK.get("dia_diem_kinh_doanh_hcm"):
