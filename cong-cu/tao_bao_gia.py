@@ -31,7 +31,7 @@ def build(bg, js):
         TK, BANK = ct, ct["ngan_hang"]
         m.TK, m.DD, m.BANK = ct, ct["dai_dien"], ct["ngan_hang"]
     k, hang = bg["khach"], bg["hang"]
-    ngay = datetime.date(*bg["ngay"])
+    ngay = datetime.date(*bg["ngay"]).strftime("%d/%m/%Y") if bg.get("ngay") else "....../....../.........."   # ngay null: để trống ngày
     cong = sum(h["sl"] * h["don_gia"] for h in hang)
     vat = cong * bg["vat_phan_tram"] // 100
     tong = cong + vat
@@ -50,7 +50,7 @@ def build(bg, js):
         m.para(d, f"Văn phòng giao dịch: {TK['van_phong']}", align=m.L, after=0)
     m.para(d, f"Điện thoại: {TK['dien_thoai']}   |   MST: {TK['mst']}", align=m.L, after=10)
     m.para(d, "BẢNG CHÀO GIÁ THIẾT BỊ", bold=True, align=m.C, size=16, after=0)
-    m.para(d, f"Số: {bg['so']}  –  Ngày {ngay.strftime('%d/%m/%Y')}", italic=True, align=m.C, after=6)
+    m.para(d, f"Số: {bg.get('so') or '.' * 24}  –  Ngày {ngay}", italic=True, align=m.C, after=6)
     m.para(d, "THÔNG TIN KHÁCH HÀNG", bold=True, after=2)
     dong2 = (("Mã số thuế", k["mst"] + (f" – ĐT: {k['dien_thoai']}" if k.get("dien_thoai") else ""))
              if k.get("mst") else ("Điện thoại", k.get("dien_thoai") or ""))

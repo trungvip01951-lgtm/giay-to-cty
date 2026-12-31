@@ -1,0 +1,26 @@
+{
+  "chi_ban_giao": true,
+  "ngay": null,
+  "can_cu": "",
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG BƯU ĐIỆN",
+    "mst": "0100687185",
+    "dia_chi": "Số 64 đường Cầu Diễn, Phường Phú Diễn, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "hang": [
+    {
+      "ten": "Máy bơm chìm, model: DWM-300F/220V",
+      "dvt": "Chiếc",
+      "sl": 3,
+      "don_gia": 5900000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 17700000,
+    "tien_thue": 1416000,
+    "tong": 19116000
+  },
+  "ten_tep": "BienBanBanGiao_VLXDBuuDien_DWM-300F"
+}

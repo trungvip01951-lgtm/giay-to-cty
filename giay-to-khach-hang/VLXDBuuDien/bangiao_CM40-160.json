@@ -1,0 +1,26 @@
+{
+  "chi_ban_giao": true,
+  "ngay": null,
+  "can_cu": "",
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN VẬT LIỆU XÂY DỰNG BƯU ĐIỆN",
+    "mst": "0100687185",
+    "dia_chi": "Số 64 đường Cầu Diễn, Phường Phú Diễn, Thành phố Hà Nội, Việt Nam",
+    "dien_thoai": ""
+  },
+  "hang": [
+    {
+      "ten": "Máy bơm nước, model: CM40-160/4.0",
+      "dvt": "Cái",
+      "sl": 2,
+      "don_gia": 8100000
+    }
+  ],
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 16200000,
+    "tien_thue": 1296000,
+    "tong": 17496000
+  },
+  "ten_tep": "BienBanBanGiao_VLXDBuuDien_CM40-160"
+}

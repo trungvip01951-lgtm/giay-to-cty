@@ -39,6 +39,8 @@ def ky(d, cot, ten=None, gap=4):
 
 
 def ngay_chu(nd):
+    if not nd:   # ngay null: để trống ngày cho anh điền tay
+        return "Hà Nội, ngày ...... tháng ...... năm .........."
     return f"Hà Nội, ngày {nd[0]} tháng {nd[1]} năm {nd[2]}"
 
 
@@ -146,6 +148,8 @@ def build(don):
     m.para(d, "Trân trọng cảm ơn Quý khách hàng đã sử dụng sản phẩm và dịch vụ của công ty chúng tôi.", italic=True, after=4)
     ky(d, ["", "ĐẠI DIỆN BÊN BÁN"], {1: TEN_GIAO}, gap=don.get("gap_ky_bh", 3))
     ngat_trang(d)
+    if don.get("chi_ban_giao"):   # chỉ làm biên bản bàn giao: bỏ 2 phiếu trước
+        d = m.new_doc()
 
     # 3. BIÊN BẢN BÀN GIAO
     dau_trang_qh(d, nd)

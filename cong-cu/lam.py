@@ -109,10 +109,11 @@ def kiem_noi_dung(loai, p, don):
     t, n = chu(p), so_trang(p)
     tl = t.lower()
     if loai == "3phieu":
-        can = 1 if don.get("chi_xuat_kho") else 3
+        can = 1 if don.get("chi_xuat_kho") or don.get("chi_ban_giao") else 3
         kiem(n == can, f"số trang {n} (cần {can}, mỗi phiếu 1 trang)")
         for i in range(1, min(n, can) + 1):
-            kiem(TIEU_DE_3P[i - 1] in chu(p, i, i), f"trang {i} là {TIEU_DE_3P[i - 1]}")
+            td = TIEU_DE_3P[2 if don.get("chi_ban_giao") else i - 1]
+            kiem(td in chu(p, i, i), f"trang {i} là {td}")
             kiem("Nguyễn Trung" in chu(p, i, i), f"trang {i} có tên Nguyễn Trung ở chỗ ký")
     elif loai in ("baogia", "denghi", "bbhong", "nghiemthu"):
         kiem(n == 1, f"số trang {n} (cần 1)")
@@ -120,6 +121,8 @@ def kiem_noi_dung(loai, p, don):
         cuoi = chu(p, n, n)
         kiem(KHOI_KY[loai] in cuoi, f"khối ký '{KHOI_KY[loai]}' ở trang cuối")
     kt = don.get("kiem_tra_hoa_don")
+    if don.get("chi_ban_giao"):
+        kt = None   # biên bản bàn giao không ghi tiền; tổng đã đối chiếu khi tạo Word
     if kt and loai in ("hd", "3phieu", "baogia"):
         so = f"{kt['tong']:,}".replace(",", ".")
         kiem(so in t, f"tổng cộng {so} có trong văn bản")
@@ -157,12 +160,12 @@ def main():
         if loai not in ("3phieu",):
             hoan_thien(docx)
         p = pdf(docx)
-        if loai == "3phieu" and so_trang(p) > (1 if don.get("chi_xuat_kho") else 3) and not (don.get("co_chu_xk") and don.get("bh_gon")):
+        if loai == "3phieu" and so_trang(p) > (1 if don.get("chi_xuat_kho") or don.get("chi_ban_giao") else 3) and not (don.get("co_chu_xk") and don.get("bh_gon")):
             bao.append("TỰ CHỈNH: 3 phiếu tràn trang → co chữ bảng xuất kho 11 + bảo hành gọn (đã ghi vào JSON)")
             don.update(co_chu_xk=11, bh_gon=True)
             json.dump(don, open(js, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
             docx = tao(loai, don, js, them or None)[0]; p = pdf(docx)
-        can = 1 if don.get("chi_xuat_kho") else 3
+        can = 1 if don.get("chi_xuat_kho") or don.get("chi_ban_giao") else 3
         while loai == "3phieu" and them and so_trang(p) > can and them["gap_ky"] > 3:   # bản có dấu tràn: bớt khoảng ký
             them = {"gap_ky": them["gap_ky"] - 1, "gap_ky_bh": them["gap_ky_bh"] - 1}
             bao.append(f"TỰ CHỈNH: khoảng chừa dấu còn {them['gap_ky']} dòng cho vừa trang")
@@ -196,7 +199,7 @@ def main():
             tmp.mkdir(exist_ok=True)
             if loai == "3phieu":
                 chay(["pdfseparate", p, tmp / "t%d.pdf"])
-                trang = [tmp / "t1.pdf"] + ([tmp / "t2.pdf", tmp / "t3.pdf", tmp / "t3.pdf"] if n >= 3 else [])
+                trang = [tmp / "t1.pdf"] * (2 if don.get("chi_ban_giao") else 1) + ([tmp / "t2.pdf", tmp / "t3.pdf", tmp / "t3.pdf"] if n >= 3 else [])
                 if don.get("nhan"):
                     nh = js.parent / (don["ten_tep"] + "_NhanGuiHang.pdf")
                     chay([sys.executable, CC / "tao_nhan_gui_hang.py", js, nh]); trang.append(nh); ra.append(nh)
