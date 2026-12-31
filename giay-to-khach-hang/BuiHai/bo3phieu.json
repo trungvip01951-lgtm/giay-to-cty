@@ -1,0 +1,31 @@
+{
+  "ngay": [
+    31,
+    12,
+    2026
+  ],
+  "can_cu": "Xuất hàng theo Báo giá số BG-28122026-008 ngày 28/12/2026",
+  "khach": {
+    "ten": "Bùi Hải",
+    "mst": "",
+    "dia_chi": "",
+    "dien_thoai": ""
+  },
+  "hang": [
+    {
+      "ten": "Hệ bơm ly tâm trục đứng\nHiệu AQUARIS\nModel: CDLF16-6\nLưu lượng: 8 - 22 m3/h, cột áp: 52 - 82 m\nCông suất: 5.5 kW / 3 Pha/380V/50Hz\nXuất xứ: Italy\nBao gồm 2 máy bơm trục đứng, bình tích áp, tủ điện, khung bệ, van vòi, cảm biến đầy đủ",
+      "dvt": "Bộ",
+      "sl": 1,
+      "don_gia": 115000000
+    }
+  ],
+  "chiet_khau_phan_tram": 5,
+  "vat_phan_tram": 8,
+  "kiem_tra_hoa_don": {
+    "cong_tien_hang": 109250000,
+    "tien_thue": 8740000,
+    "tong": 117990000
+  },
+  "bao_hanh": "24 tháng",
+  "ten_tep": "Bo3Phieu_BuiHai_CDLF16-6_31122026"
+}

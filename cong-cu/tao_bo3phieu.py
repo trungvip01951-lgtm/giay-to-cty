@@ -69,7 +69,9 @@ def build(don):
     k, nd, hang = don["khach"], don["ngay"], don["hang"]
     dt = k.get("dien_thoai") or m.dots(30)
     k = dict(k, dia_chi=k.get("dia_chi") or m.dots(70))
-    cong = sum(h["sl"] * h["don_gia"] for h in hang)
+    goc = sum(h["sl"] * h["don_gia"] for h in hang)
+    ck = goc * don.get("chiet_khau_phan_tram", 0) // 100   # chiết khấu trên giá chưa VAT
+    cong = goc - ck
     vat = cong * don["vat_phan_tram"] // 100 if don.get("vat_phan_tram") is not None else None   # None: không tách VAT
     tong = cong + (vat or 0)
     kt = don.get("kiem_tra_hoa_don")
@@ -104,7 +106,8 @@ def build(don):
                 for i, h in enumerate(hang, 1)]
         t = m.table(d, ["STT", "Mã kho", "Tên vật tư / Model", "ĐVT", "SL", "Đơn giá", "Thành tiền"], rows,
                     [1.3, 2.0, 5.1, 1.3, 1.0, 2.6, 2.7], size=don.get("co_chu_xk", 12), center_cols=(0, 1, 3, 4, 5, 6))  # nhiều dòng hàng: co_chu_xk 11
-        dong_tien = ((("Cộng:", cong), (f"VAT {don['vat_phan_tram']}%:", vat)) if vat is not None else ()) + (("Tổng tiền thanh toán:", tong),)
+        dong_ck = (("Cộng tiền hàng:", goc), (f"Chiết khấu {don['chiet_khau_phan_tram']}%:", -ck)) if ck else ()
+        dong_tien = dong_ck + ((("Còn lại sau chiết khấu:" if ck else "Cộng:", cong), (f"VAT {don['vat_phan_tram']}%:", vat)) if vat is not None else ()) + (("Tổng tiền thanh toán:", tong),)
         for nhan, v in dong_tien:
             c = t.add_row().cells
             a = c[0].merge(c[5]); a.paragraphs[0].alignment = m.R; m.run(a.paragraphs[0], nhan, bold=True)
