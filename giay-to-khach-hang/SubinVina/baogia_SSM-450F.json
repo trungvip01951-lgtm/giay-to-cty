@@ -1,0 +1,39 @@
+{
+  "so": "BG-31122026-001",
+  "ngay": [
+    2026,
+    12,
+    31
+  ],
+  "khach": {
+    "ten": "CÔNG TY CỔ PHẦN SUBIN VINA",
+    "dien_thoai": "",
+    "dia_chi": "Số 415, phố Thanh Bình, Phường Hà Đông, TP Hà Nội, Việt Nam",
+    "mst": "0107971237"
+  },
+  "hang": [
+    {
+      "ten": "Bơm chìm nước thải\nHiệu PEROTAC\nModel: SSM-450F (1 pha)\nLưu lượng max: 18 m³/h\nCột áp max: 12 m\nCông suất: 0.45 kW / 1 Pha/220V/50Hz\nXuất xứ: Đài Loan",
+      "dvt": "cái",
+      "sl": 1,
+      "don_gia": 2500000
+    }
+  ],
+  "vat_phan_tram": 10,
+  "kiem_tra": [
+    2500000,
+    250000,
+    2750000
+  ],
+  "ghi_chu": [
+    "Hàng mới 100%, nhập khẩu có đầy đủ CO, CQ; bảo hành 12 tháng theo điều kiện của hãng",
+    "Giao hàng trong vòng 1 ngày. Hiệu lực báo giá: 30 ngày kể từ ngày báo giá"
+  ],
+  "thanh_toan": "100% trước khi nhận hàng hoặc ngay khi nhận hàng",
+  "giao_hang": "Trong vòng 1 ngày kể từ ngày nhận được tiền của bên mua",
+  "dia_diem_giao": "Theo thỏa thuận của 2 bên",
+  "ten_tep": "BaoGia_SubinVina_SSM-450F_31122026",
+  "kiem_tra_hoa_don": {
+    "tong": 2750000
+  }
+}
