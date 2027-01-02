@@ -1,0 +1,64 @@
+[
+ {
+  "trang": 1,
+  "sau": "Khách hàng:",
+  "thanh": "CÔNG TY TNHH HECOSITE",
+  "kieu": "Bold"
+ },
+ {
+  "trang": 1,
+  "tim": "Địa chỉ:",
+  "lan": 1,
+  "thanh": "Địa chỉ giao:",
+  "kieu": "Bold",
+  "mau": "#555555"
+ },
+ {
+  "trang": 1,
+  "sau": "Địa chỉ:",
+  "lan": 1,
+  "cach": 33,
+  "thanh": "Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3,"
+ },
+ {
+  "trang": 1,
+  "sau": "Địa chỉ:",
+  "lan": 1,
+  "cach": 33,
+  "xuong": 13.5,
+  "thanh": "C5 Đường D1, Khu Công nghiệp Cát Lái, TP Hồ Chí Minh"
+ },
+ {
+  "trang": 2,
+  "tim": "PDG",
+  "thanh": "PGD"
+ },
+ {
+  "trang": 1,
+  "tim": "VAT 8%:",
+  "thanh": "VAT 10%:",
+  "canh": "phai",
+  "kieu": "Bold"
+ },
+ {
+  "trang": 1,
+  "tim": "1.376.000",
+  "thanh": "1.720.000",
+  "canh": "phai",
+  "kieu": "Bold"
+ },
+ {
+  "trang": 1,
+  "tim": "18.576.000",
+  "thanh": "18.920.000",
+  "canh": "phai",
+  "kieu": "Bold",
+  "mau": "#1a4fa3"
+ },
+ {
+  "trang": 1,
+  "tim": "Mười tám triệu năm trăm bảy mươi sáu nghìn đồng./.",
+  "thanh": "Mười tám triệu chín trăm hai mươi nghìn đồng./.",
+  "kieu": "Italic"
+ }
+]

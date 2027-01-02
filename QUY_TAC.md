@@ -27,3 +27,5 @@
 - Từ 16/12/2026 (anh: "Tất cả giấy tờ trả file ở đây hết cho a nhé để tiện a tải về hay lấy chuyển khách"): giấy tờ thành phẩm tải lên Google Drive của anh, thư mục "Giấy tờ công ty" (https://drive.google.com/drive/folders/1ke3VpGXrH7JzmCExW_lz6JEbEd-xfO5n), gửi link về kênh giấy-tờ-công-ty; kho vẫn lưu như cũ.
 - Để trống ngày: JSON báo giá / 3 phiếu ghi `"ngay": null` (báo giá để `"so": ""` thì số cũng để trống). Chỉ cần biên bản bàn giao: `"chi_ban_giao": true` với lam.py 3phieu (--in ra 2 bản).
 - Đơn có chiết khấu: JSON 3 phiếu thêm `"chiet_khau_phan_tram": 5`; tính trên giá chưa VAT, phiếu xuất kho hiện rõ dòng chiết khấu, VAT tính sau chiết khấu.
+- VAT từ 01/01/2027: mức 8% (Nghị định 174/2025) hết hạn 31/12/2026, chưa thấy văn bản gia hạn (tra 02/01/2027). Giấy tờ đề ngày 2027 ghi 8% thì phải nhắc anh và làm sẵn bản 10%; không tự đổi giá bản anh giao.
+- Điền/sửa chữ ngay trên PDF phần mềm báo giá: cong-cu/sua_chu_pdf.py; giáp lai đè chữ thì thêm tham số vị trí (0-1) cuối lệnh chen_dau_pdf.py.

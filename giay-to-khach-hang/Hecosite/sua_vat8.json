@@ -1,0 +1,36 @@
+[
+ {
+  "trang": 1,
+  "sau": "Khách hàng:",
+  "thanh": "CÔNG TY TNHH HECOSITE",
+  "kieu": "Bold"
+ },
+ {
+  "trang": 1,
+  "tim": "Địa chỉ:",
+  "lan": 1,
+  "thanh": "Địa chỉ giao:",
+  "kieu": "Bold",
+  "mau": "#555555"
+ },
+ {
+  "trang": 1,
+  "sau": "Địa chỉ:",
+  "lan": 1,
+  "cach": 33,
+  "thanh": "Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3,"
+ },
+ {
+  "trang": 1,
+  "sau": "Địa chỉ:",
+  "lan": 1,
+  "cach": 33,
+  "xuong": 13.5,
+  "thanh": "C5 Đường D1, Khu Công nghiệp Cát Lái, TP Hồ Chí Minh"
+ },
+ {
+  "trang": 2,
+  "tim": "PDG",
+  "thanh": "PGD"
+ }
+]
