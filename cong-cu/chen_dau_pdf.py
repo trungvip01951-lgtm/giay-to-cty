@@ -38,7 +38,7 @@ def tim_khoi_ky(pdf, trang, tieu_de="ĐẠI DIỆN BÊN BÁN"):
     return (x0 + x1) / 2, y_bot
 
 
-def main(vao, ra, anh_ghep, anh_dau, mm=40.0, tieu_de="ĐẠI DIỆN BÊN BÁN"):
+def main(vao, ra, anh_ghep, anh_dau, mm=40.0, tieu_de="ĐẠI DIỆN BÊN BÁN", giap_lai_y=0.5):   # giap_lai_y: tâm giáp lai tính từ đỉnh trang (0-1), dời khi đè chữ
     rd = PdfReader(vao)
     n = len(rd.pages)
     pw, ph = float(rd.pages[0].mediabox.width), float(rd.pages[0].mediabox.height)
@@ -61,7 +61,7 @@ def main(vao, ra, anh_ghep, anh_dau, mm=40.0, tieu_de="ĐẠI DIỆN BÊN BÁN")
         c = canvas.Canvas(buf, pagesize=(pw, ph))
         lw = seal_pt / n
         if n > 1:                                  # giáp lai chỉ có nghĩa khi tài liệu từ 2 trang
-            c.drawImage(ImageReader(lat[k]), pw - lw, ph / 2 - seal_pt / 2, width=lw, height=seal_pt, mask="auto")
+            c.drawImage(ImageReader(lat[k]), pw - lw, ph * (1 - giap_lai_y) - seal_pt / 2, width=lw, height=seal_pt, mask="auto")
         if ky and k == n - 1:
             c.drawImage(ImageReader(anh_ghep), gx, ph - gy_top - gh, width=gw, height=gh, mask="auto")
         c.save()
@@ -76,4 +76,4 @@ def main(vao, ra, anh_ghep, anh_dau, mm=40.0, tieu_de="ĐẠI DIỆN BÊN BÁN")
 if __name__ == "__main__":
     if len(sys.argv) < 5:
         raise SystemExit(__doc__)
-    main(*sys.argv[1:5], *(float(x) for x in sys.argv[5:6]), *sys.argv[6:7])
+    main(*sys.argv[1:5], *(float(x) for x in sys.argv[5:6]), *sys.argv[6:7], *(float(x) for x in sys.argv[7:8]))
